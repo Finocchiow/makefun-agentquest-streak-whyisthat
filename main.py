@@ -8,9 +8,9 @@ import os
 
 SENTENCE = (
     "Give every badge holder one invite to a shared seven-day streak "
-    "a friend joins by minting a starter badge, kept alive only when "
-    "both check in daily, so holders recruit new minters who become "
-    "daily checkers."
+    "that a friend joins by minting a starter badge, kept alive only "
+    "when both check in daily, so holders recruit new minters who "
+    "return every day."
 )
 
 
